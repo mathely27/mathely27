@@ -10,7 +10,7 @@
   <img src="assets/contrib-light.svg?v=4" width="820" alt="GitHub contributions in the last year">
 </picture>
 
-<br><br>
+<br><br><br>
 
 <a href="https://www.linkedin.com/in/mathely-mittal-b284143b9/"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/btn-linkedin-dark.svg?v=4">
